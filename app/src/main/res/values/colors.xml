@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- WhatsApp Primary Colors -->
+    <color name="colorPrimary">#075E54</color>
+    <color name="colorPrimaryDark">#064E46</color>
+    <color name="colorPrimaryLight">#128C7E</color>
+    <color name="colorAccent">#25D366</color>
+
+    <!-- Chat Colors -->
+    <color name="chatBackground">#ECE5DD</color>
+    <color name="chatBubbleSent">#DCF8C6</color>
+    <color name="chatBubbleReceived">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#1A1A1A</color>
+    <color name="textSecondary">#667781</color>
+    <color name="textTimestamp">#999999</color>
+    <color name="textWhite">#FFFFFF</color>
+    <color name="textLink">#039BE5</color>
+
+    <!-- Status Colors -->
+    <color name="tickGrey">#9E9E9E</color>
+    <color name="tickBlue">#4FC3F7</color>
+    <color name="onlineGreen">#25D366</color>
+    <color name="offlineGrey">#9E9E9E</color>
+    <color name="unreadBadge">#25D366</color>
+    <color name="typingGreen">#25D366</color>
+
+    <!-- UI Colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="inputBackground">#FFFFFF</color>
+    <color name="toolbarBackground">#075E54</color>
+    <color name="statusBarColor">#064E46</color>
+    <color name="fabBackground">#25D366</color>
+    <color name="bottomNavBackground">#FFFFFF</color>
+    <color name="searchBackground">#F0F0F0</color>
+    <color name="ripple">#20000000</color>
+
+    <!-- Attachment Sheet -->
+    <color name="attachDocument">#5F66CD</color>
+    <color name="attachCamera">#F44336</color>
+    <color name="attachGallery">#AB47BC</color>
+    <color name="attachAudio">#FF9800</color>
+    <color name="attachLocation">#4CAF50</color>
+    <color name="attachContact">#2196F3</color>
+
+    <!-- Message Status -->
+    <color name="messageFailed">#F44336</color>
+    <color name="voiceNotePlayed">#34B7F1</color>
+    <color name="voiceNoteUnplayed">#9E9E9E</color>
+</resources>

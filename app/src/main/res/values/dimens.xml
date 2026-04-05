@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Avatar -->
+    <dimen name="avatar_size_large">56dp</dimen>
+    <dimen name="avatar_size_medium">40dp</dimen>
+    <dimen name="avatar_size_small">36dp</dimen>
+    <dimen name="avatar_size_mini">28dp</dimen>
+
+    <!-- Chat Bubbles -->
+    <dimen name="bubble_corner_radius">7.5dp</dimen>
+    <dimen name="bubble_padding_horizontal">8dp</dimen>
+    <dimen name="bubble_padding_vertical">6dp</dimen>
+    <dimen name="bubble_margin_horizontal">8dp</dimen>
+    <dimen name="bubble_margin_vertical">2dp</dimen>
+    <dimen name="bubble_tail_width">8dp</dimen>
+
+    <!-- General Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+
+    <!-- Input -->
+    <dimen name="input_bar_min_height">48dp</dimen>
+    <dimen name="input_bar_corner_radius">24dp</dimen>
+    <dimen name="send_button_size">48dp</dimen>
+    <dimen name="attach_button_size">24dp</dimen>
+
+    <!-- Contact List Item -->
+    <dimen name="contact_item_height">72dp</dimen>
+    <dimen name="unread_badge_size">22dp</dimen>
+    <dimen name="unread_badge_text_size">11sp</dimen>
+
+    <!-- Image Message -->
+    <dimen name="image_message_max_width">240dp</dimen>
+    <dimen name="image_message_max_height">320dp</dimen>
+    <dimen name="image_message_min_width">150dp</dimen>
+    <dimen name="image_message_corner_radius">8dp</dimen>
+
+    <!-- Voice Note -->
+    <dimen name="voice_note_waveform_height">32dp</dimen>
+
+    <!-- Toolbar -->
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="toolbar_elevation">4dp</dimen>
+
+    <!-- FAB -->
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Date Separator -->
+    <dimen name="date_separator_padding_horizontal">12dp</dimen>
+    <dimen name="date_separator_padding_vertical">4dp</dimen>
+    <dimen name="date_separator_corner_radius">7dp</dimen>
+
+    <!-- Tick Icons -->
+    <dimen name="tick_icon_size">16dp</dimen>
+
+    <!-- Typing Indicator -->
+    <dimen name="typing_dot_size">6dp</dimen>
+</resources>

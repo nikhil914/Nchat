@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base App Theme -->
+    <style name="Theme.NChat" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/statusBarColor</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:statusBarColor">@color/statusBarColor</item>
+        <item name="android:navigationBarColor">@color/bottomNavBackground</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/chatBackground</item>
+    </style>
+
+    <!-- Login Theme -->
+    <style name="Theme.NChat.Login" parent="Theme.NChat">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+
+    <!-- Toolbar Style -->
+    <style name="NChat.Toolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@color/toolbarBackground</item>
+        <item name="titleTextColor">@color/textWhite</item>
+        <item name="subtitleTextColor">@color/textWhite</item>
+    </style>
+
+    <!-- Text Input Style -->
+    <style name="NChat.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/colorPrimary</item>
+    </style>
+
+    <!-- Base Button Style -->
+    <style name="NChat.Button" parent="Widget.MaterialComponents.Button" />
+
+    <!-- Button Styles -->
+    <style name="NChat.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/colorAccent</item>
+        <item name="android:textColor">@color/textWhite</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <style name="NChat.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+    </style>
+
+    <!-- Base Text Style -->
+    <style name="NChat.Text" parent="android:Widget.TextView">
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+    <!-- Contact Name Text -->
+    <style name="NChat.Text.ContactName">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- Last Message Preview Text -->
+    <style name="NChat.Text.LastMessage">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/textSecondary</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- Timestamp Text -->
+    <style name="NChat.Text.Timestamp">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/textTimestamp</item>
+    </style>
+
+    <!-- Chat Message Text -->
+    <style name="NChat.Text.Message">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- Date Separator -->
+    <style name="NChat.Text.DateSeparator">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/textSecondary</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+</resources>

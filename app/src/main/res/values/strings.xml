@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NChat</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome to NChat</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="hint_user_id">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">LOG IN</string>
+    <string name="login_error_empty_user">Please enter your username</string>
+    <string name="login_error_empty_password">Please enter your password</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_chats">Chats</string>
+    <string name="nav_calls">Calls</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Contacts -->
+    <string name="contacts_empty">No conversations yet</string>
+    <string name="contacts_empty_subtitle">Start chatting with your contacts</string>
+    <string name="search_hint">Search…</string>
+
+    <!-- Chat -->
+    <string name="chat_hint">Type a message</string>
+    <string name="typing_indicator">typing…</string>
+    <string name="online">online</string>
+    <string name="last_seen_format">last seen %s</string>
+    <string name="today">TODAY</string>
+    <string name="yesterday">YESTERDAY</string>
+    <string name="unread_messages">%d UNREAD MESSAGES</string>
+    <string name="message_deleted">This message was deleted</string>
+
+    <!-- Media Labels -->
+    <string name="media_photo">📷 Photo</string>
+    <string name="media_video">🎬 Video</string>
+    <string name="media_audio">🎵 Audio</string>
+    <string name="media_voice">🎤 Voice message</string>
+    <string name="media_location">📍 Location</string>
+    <string name="media_document">📄 Document</string>
+
+    <!-- Attachment Sheet -->
+    <string name="attach_document">Document</string>
+    <string name="attach_camera">Camera</string>
+    <string name="attach_gallery">Gallery</string>
+    <string name="attach_audio">Audio</string>
+    <string name="attach_location">Location</string>
+    <string name="attach_contact">Contact</string>
+
+    <!-- Calls Tab -->
+    <string name="calls_coming_soon">Voice &amp; Video Calls</string>
+    <string name="calls_coming_soon_subtitle">Coming Soon</string>
+
+    <!-- Settings -->
+    <string name="settings_profile">Profile</string>
+    <string name="settings_logout">Log Out</string>
+    <string name="settings_logout_confirm">Are you sure you want to log out?</string>
+    <string name="settings_about">About NChat</string>
+    <string name="settings_version">Version %s</string>
+
+    <!-- Notifications -->
+    <string name="notification_reply">Reply</string>
+    <string name="notification_mark_read">Mark as read</string>
+    <string name="notification_new_message">New message</string>
+
+    <!-- General -->
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="retry">Retry</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+
+    <!-- Service -->
+    <string name="service_notification_title">NChat</string>
+    <string name="service_notification_text">Connected</string>
+</resources>
