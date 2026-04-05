@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Network Security Configuration
+    DEBUG / LOCAL DEVELOPMENT ONLY.
+    Allows cleartext HTTP to any IP address so the Android device
+    can reach the local PC server (e.g. 192.168.8.7:8080).
+    Android <domain> tags do NOT support raw IP addresses.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
+
