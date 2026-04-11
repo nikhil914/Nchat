@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/contact_item_height"
+    android:background="?attr/selectableItemBackground"
+    android:paddingHorizontal="@dimen/spacing_lg"
+    android:paddingVertical="@dimen/spacing_sm">
+
+    <!-- Avatar -->
+    <ImageView
+        android:id="@+id/ivAvatar"
+        android:layout_width="@dimen/avatar_size_large"
+        android:layout_height="@dimen/avatar_size_large"
+        android:background="@drawable/bg_avatar_placeholder"
+        android:contentDescription="Contact avatar"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Avatar Initials Fallback -->
+    <TextView
+        android:id="@+id/tvAvatarInitials"
+        android:layout_width="@dimen/avatar_size_large"
+        android:layout_height="@dimen/avatar_size_large"
+        android:gravity="center"
+        android:textColor="@color/textWhite"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/ivAvatar"
+        app:layout_constraintEnd_toEndOf="@id/ivAvatar"
+        app:layout_constraintStart_toStartOf="@id/ivAvatar"
+        app:layout_constraintTop_toTopOf="@id/ivAvatar"
+        tools:text="NK" />
+
+    <!-- Online Status Dot -->
+    <View
+        android:id="@+id/viewOnlineDot"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:background="@drawable/bg_unread_badge"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/ivAvatar"
+        app:layout_constraintEnd_toEndOf="@id/ivAvatar" />
+
+    <!-- Contact Name -->
+    <TextView
+        android:id="@+id/tvContactName"
+        style="@style/NChat.Text.ContactName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_md"
+        android:layout_marginEnd="@dimen/spacing_sm"
+        app:layout_constraintBottom_toTopOf="@id/tvLastMessage"
+        app:layout_constraintEnd_toStartOf="@id/tvTimestamp"
+        app:layout_constraintStart_toEndOf="@id/ivAvatar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="John Doe" />
+
+    <!-- Last Message Preview -->
+    <LinearLayout
+        android:id="@+id/layoutLastMessage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_md"
+        android:layout_marginTop="2dp"
+        android:layout_marginEnd="@dimen/spacing_sm"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tvUnreadCount"
+        app:layout_constraintStart_toEndOf="@id/ivAvatar"
+        app:layout_constraintTop_toBottomOf="@id/tvContactName">
+
+        <!-- Delivery Status Icon (for sent messages) -->
+        <ImageView
+            android:id="@+id/ivDeliveryStatus"
+            android:layout_width="@dimen/tick_icon_size"
+            android:layout_height="@dimen/tick_icon_size"
+            android:layout_marginEnd="2dp"
+            android:contentDescription="Delivery status"
+            android:visibility="gone"
+            tools:src="@drawable/ic_tick_double_blue"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tvLastMessage"
+            style="@style/NChat.Text.LastMessage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="Hey! How are you?" />
+    </LinearLayout>
+
+    <!-- Timestamp -->
+    <TextView
+        android:id="@+id/tvTimestamp"
+        style="@style/NChat.Text.Timestamp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvContactName"
+        tools:text="12:45 PM" />
+
+    <!-- Unread Count Badge -->
+    <TextView
+        android:id="@+id/tvUnreadCount"
+        android:layout_width="@dimen/unread_badge_size"
+        android:layout_height="@dimen/unread_badge_size"
+        android:background="@drawable/bg_unread_badge"
+        android:gravity="center"
+        android:textColor="@color/textWhite"
+        android:textSize="@dimen/unread_badge_text_size"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/layoutLastMessage"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/layoutLastMessage"
+        tools:text="3"
+        tools:visibility="visible" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:background="@color/divider"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/tvContactName" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
