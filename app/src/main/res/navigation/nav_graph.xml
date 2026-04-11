@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_chats">
+
+    <fragment
+        android:id="@+id/nav_chats"
+        android:name="com.example.nchat.presentation.contacts.ContactsFragment"
+        android:label="@string/nav_chats" />
+
+    <fragment
+        android:id="@+id/nav_calls"
+        android:name="com.example.nchat.presentation.calls.CallsFragment"
+        android:label="@string/nav_calls" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.nchat.presentation.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+</navigation>
