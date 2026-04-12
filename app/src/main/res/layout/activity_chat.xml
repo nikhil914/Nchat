@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/chatBackground">
+
+    <!-- AppBarLayout handles status bar insets automatically -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/toolbarBackground"
+            app:contentInsetStartWithNavigation="0dp"
+            app:navigationIcon="@drawable/ic_back"
+            app:navigationIconTint="@color/textWhite">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <!-- Contact Avatar -->
+                <ImageView
+                    android:id="@+id/ivContactAvatar"
+                    android:layout_width="@dimen/avatar_size_small"
+                    android:layout_height="@dimen/avatar_size_small"
+                    android:background="@drawable/bg_avatar_placeholder"
+                    android:contentDescription="Contact avatar"
+                    android:scaleType="centerCrop" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_md"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <!-- Contact Name -->
+                    <TextView
+                        android:id="@+id/tvContactName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:textColor="@color/textWhite"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        tools:text="John Doe" />
+
+                    <!-- Online / Typing Status -->
+                    <TextView
+                        android:id="@+id/tvStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:textColor="#B0FFFFFF"
+                        android:textSize="13sp"
+                        tools:text="online" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.appbar.MaterialToolbar>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Messages RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMessages"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingVertical="@dimen/spacing_sm"
+        app:layout_constraintBottom_toTopOf="@id/layoutReplyPreview"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/appBarLayout" />
+
+    <!-- Reply Preview (hidden by default) -->
+    <LinearLayout
+        android:id="@+id/layoutReplyPreview"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:orientation="horizontal"
+        android:padding="@dimen/spacing_sm"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/layoutInputBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <View
+            android:layout_width="3dp"
+            android:layout_height="match_parent"
+            android:background="@color/colorAccent" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvReplyName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/colorPrimary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="John Doe" />
+
+            <TextView
+                android:id="@+id/tvReplyContent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/textSecondary"
+                android:textSize="13sp"
+                tools:text="Hello!" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btnCloseReply"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center_vertical"
+            android:contentDescription="Close reply"
+            android:padding="4dp"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            app:tint="@color/textSecondary" />
+    </LinearLayout>
+
+    <!-- Input Bar — fitsSystemWindows for keyboard + nav bar -->
+    <LinearLayout
+        android:id="@+id/layoutInputBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/chatBackground"
+        android:fitsSystemWindows="true"
+        android:gravity="center_vertical|bottom"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/spacing_sm"
+        android:paddingTop="@dimen/spacing_xs"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Input field container -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input_bar"
+            android:gravity="center_vertical|bottom"
+            android:minHeight="@dimen/input_bar_min_height"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/spacing_sm">
+
+            <!-- Emoji Button -->
+            <ImageView
+                android:id="@+id/btnEmoji"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginBottom="10dp"
+                android:contentDescription="Emoji"
+                android:padding="2dp"
+                android:src="@android:drawable/ic_menu_myplaces"
+                app:tint="@color/textSecondary" />
+
+            <!-- Message Input -->
+            <EditText
+                android:id="@+id/etMessage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="@string/chat_hint"
+                android:inputType="textMultiLine|textCapSentences"
+                android:maxLines="5"
+                android:paddingHorizontal="@dimen/spacing_sm"
+                android:paddingVertical="@dimen/spacing_md"
+                android:textColor="@color/textPrimary"
+                android:textColorHint="@color/textSecondary"
+                android:textSize="16sp" />
+
+            <!-- Attach Button -->
+            <ImageView
+                android:id="@+id/btnAttach"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginBottom="10dp"
+                android:contentDescription="Attach"
+                android:padding="2dp"
+                android:rotation="45"
+                android:src="@android:drawable/ic_input_add"
+                app:tint="@color/textSecondary" />
+
+            <!-- Camera Button -->
+            <ImageView
+                android:id="@+id/btnCamera"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:layout_marginBottom="10dp"
+                android:contentDescription="Camera"
+                android:padding="2dp"
+                android:src="@android:drawable/ic_menu_camera"
+                app:tint="@color/textSecondary" />
+        </LinearLayout>
+
+        <!-- Send / Mic Button -->
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnSendMic"
+            android:layout_width="@dimen/send_button_size"
+            android:layout_height="@dimen/send_button_size"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:layout_marginBottom="4dp"
+            android:contentDescription="Send or Record"
+            android:src="@drawable/ic_mic"
+            app:backgroundTint="@color/colorAccent"
+            app:elevation="2dp"
+            app:fabCustomSize="48dp"
+            app:maxImageSize="24dp"
+            app:tint="@color/textWhite" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

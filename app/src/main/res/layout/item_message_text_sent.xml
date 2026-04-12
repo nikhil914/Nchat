@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="56dp"
+    android:layout_marginEnd="@dimen/bubble_margin_horizontal"
+    android:layout_marginVertical="@dimen/bubble_margin_vertical"
+    android:layout_gravity="end">
+
+    <LinearLayout
+        android:id="@+id/bubbleContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:background="@drawable/bg_bubble_sent"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/bubble_padding_horizontal"
+        android:paddingTop="@dimen/bubble_padding_vertical"
+        android:paddingBottom="@dimen/bubble_padding_vertical">
+
+        <!-- Quoted Message (Reply) -->
+        <LinearLayout
+            android:id="@+id/layoutQuotedMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:background="#15000000"
+            android:orientation="vertical"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvQuotedSender"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/colorPrimary"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                tools:text="You" />
+
+            <TextView
+                android:id="@+id/tvQuotedContent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:textColor="@color/textSecondary"
+                android:textSize="13sp"
+                tools:text="Previous message" />
+        </LinearLayout>
+
+        <!-- Message Content -->
+        <TextView
+            android:id="@+id/tvMessageContent"
+            style="@style/NChat.Text.Message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:autoLink="web|email|phone"
+            android:linksClickable="true"
+            android:textColorLink="@color/textLink"
+            tools:text="Hello! How are you doing today?" />
+
+        <!-- Time + Status -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvTimestamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/textTimestamp"
+                android:textSize="11sp"
+                tools:text="12:45 PM" />
+
+            <ImageView
+                android:id="@+id/ivDeliveryStatus"
+                android:layout_width="@dimen/tick_icon_size"
+                android:layout_height="@dimen/tick_icon_size"
+                android:layout_marginStart="4dp"
+                android:contentDescription="Delivery status"
+                tools:src="@drawable/ic_tick_double_blue" />
+        </LinearLayout>
+
+    </LinearLayout>
+</FrameLayout>
