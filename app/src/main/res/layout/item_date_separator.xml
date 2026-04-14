@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="@dimen/spacing_sm">
+
+    <TextView
+        android:id="@+id/tvDate"
+        style="@style/NChat.Text.DateSeparator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_date_separator"
+        android:paddingHorizontal="@dimen/date_separator_padding_horizontal"
+        android:paddingVertical="@dimen/date_separator_padding_vertical" />
+</FrameLayout>
